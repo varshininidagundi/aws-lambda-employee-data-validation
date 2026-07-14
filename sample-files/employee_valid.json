@@ -1,0 +1,8 @@
+{
+  "employee_id": 101,
+  "name": "Varshini",
+  "department": "Quality Assurance",
+  "designation": "Trainee QA Engineer",
+  "salary": 45000,
+  "email": "varshini@example.com"
+}
